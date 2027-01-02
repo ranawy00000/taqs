@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>طقس بكره — توقعات بكره</title>
+    <link>https://weather.awalsoft.com</link>
+    <description>توقعات بكره لكل محافظة في مصر</description>
+    <language>ar-eg</language>
+    <lastBuildDate>Sat, 02 Jan 2027 19:27:11 GMT</lastBuildDate>
+    <atom:link href="https://weather.awalsoft.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>بكره في مصر: من 6° في شمال سيناء إلى 27° في قنا</title>
+      <link>https://weather.awalsoft.com</link>
+      <guid isPermaLink="false">https://weather.awalsoft.com/#post-2027-01-03</guid>
+      <pubDate>Sat, 02 Jan 2027 19:27:11 GMT</pubDate>
+      <description>بكره الأحد 3 يناير
+
+تنبيه شبورة بكره: من 3 إلى 9 صباحًا على بعض الطرق.
+
+الإسكندرية: العظمى 19°، الصغرى 10°.
+القاهرة: العظمى 21°، الصغرى 11°.
+أعلى عظمى 27° في قنا.
+الجو مائل للبرودة نهارًا وبارد ليلًا على أغلب الأنحاء.
+النسب غير المكتوبة تعني أن المصادر لم تذكر نسبة أمطار.
+العظمى والصغرى من بيان الأرصاد الصادر 30 ديسمبر (من الجمعة 1 إلى الثلاثاء 5 يناير 2027)، نُقل عن صدى البلد. الأمطار من موديل ECMWF على نقطة المدينة.
+
+التفاصيل لكل محافظة: https://weather.awalsoft.com/2027-01-03?utm_source=telegram&amp;utm_medium=channel&amp;utm_campaign=daily&amp;utm_content=2027-01-03</description>
+      <enclosure url="https://weather.awalsoft.com/feed/2027-01-03.jpg" length="80584" type="image/jpeg"/>
+      <media:content url="https://weather.awalsoft.com/feed/2027-01-03.jpg" type="image/jpeg" medium="image" width="1080" height="1080"/>
+    </item>
+    <item>
+      <title>بكره في مصر: من 6° في شمال سيناء إلى 26° في أسوان</title>
+      <link>https://weather.awalsoft.com</link>
+      <guid isPermaLink="false">https://weather.awalsoft.com/#post-2027-01-02</guid>
+      <pubDate>Fri, 01 Jan 2027 18:16:20 GMT</pubDate>
+      <description>بكره السبت 2 يناير
+
+تنبيه شبورة بكره: من 3 إلى 9 صباحًا على بعض الطرق.
+
+الإسكندرية: العظمى 19°، الصغرى 11°.
+القاهرة: العظمى 21°، الصغرى 10°.
+أعلى عظمى 26° في قنا.
+الجو مائل للبرودة نهارًا وبارد ليلًا على أغلب الأنحاء.
+النسب غير المكتوبة تعني أن المصادر لم تذكر نسبة أمطار.
+العظمى والصغرى من بيان الأرصاد (من السبت 2 إلى الأربعاء 6 يناير 2027)، نُقل عن youlyou.com. الأمطار من موديل ECMWF على نقطة المدينة.
+
+التفاصيل لكل محافظة: https://ranawy00000.github.io/taqs/2027-01-02?utm_source=telegram&amp;utm_medium=channel&amp;utm_campaign=daily&amp;utm_content=2027-01-02</description>
+      <enclosure url="https://weather.awalsoft.com/feed/2027-01-02.jpg" length="89285" type="image/jpeg"/>
+      <media:content url="https://weather.awalsoft.com/feed/2027-01-02.jpg" type="image/jpeg" medium="image" width="1080" height="1080"/>
+    </item>
+  </channel>
+</rss>

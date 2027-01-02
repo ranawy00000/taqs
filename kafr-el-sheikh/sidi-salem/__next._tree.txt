@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/0gjemxqgya_28.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"city","t":"d","k":"sidi-salem","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"kafr-el-sheikh","s":["accuracy","ae","api","bulletin","ca","countries","de","disagreement","dz","economy","en","farm","fog","install","iq","jo","ma","offline","planes","prayer-times","preview-scene","prices","rain","sa","sea","sources","sy","trains","v","world-clock","zone"]},"h":393280,"c":"$Q3"}]]
+1:[["children",{"s":"(eg)","h":262192,"c":"$Q2"}]]
+0:{"b":"uHNMrU5hedmr6qwxBm4py","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

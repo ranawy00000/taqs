@@ -1,0 +1,30 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/_next/static/chunks/21ts0c8tyl76z.js"
+c:"/_next/static/chunks/2cr2xlnoqdilp.js"
+d:"/_next/static/chunks/3iy7fa711l5mc.js"
+e:I[73296,["$b","$c","$d"],"default"]
+f:I[22016,["$b","$c","$d"],""]
+10:I[97367,["$4"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4"],"$16"]
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"className":"home2","children":[["$","section",null,{"className":"card-answer","children":[["$","h1",null,{"className":"hero-date","children":"الاثنين 4 يناير 2027"}],["$","p",null,{"className":"hero-cap","children":["توقعات يوم ","الاثنين 4 يناير 2027"," لكل محافظات مصر."]}]]}],["$","$Le",null,{"path":"/2027-01-04","date":"2027-01-04","title":"طقس بكره الاثنين 4 يناير 2027 — توقعات كل محافظات مصر","numbers":""}],["$","div",null,{"className":"block","children":[["$","p",null,{"className":"lede","role":"note","children":"لم يُنشر كارت توقعات لهذا اليوم. يُنشر كارت كل يوم في اليوم السابق له، ولا إصدار مسجَّل لذلك اليوم السابق. وآخر كارت لدينا ليوم الأحد 3 يناير 2027."}],["$","p",null,{"className":"lede","children":["$","$Lf",null,{"href":"/2027-01-03","children":"توقعات الأحد 3 يناير 2027"}]}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2cr2xlnoqdilp.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3iy7fa711l5mc.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"2027-01-04","s":["accuracy","ae","api","bulletin","ca","countries","de","disagreement","dz","economy","en","farm","fog","install","iq","jo","ma","offline","planes","prayer-times","preview-scene","prices","rain","sa","sea","sources","sy","trains","v","world-clock","zone"]},"h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(eg)","h":262192,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f1e6","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0d1a17","media":"(prefers-color-scheme: dark)"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"طقس بكره الاثنين 4 يناير 2027 — توقعات كل محافظات مصر | طقس بكره"}],["$","meta","1",{"name":"description","content":"صفحة الاثنين 4 يناير 2027: لم تصل البيانات بعد. وآخر يوم لدينا بياناته: الأحد 3 يناير 2027."}],["$","meta","2",{"name":"application-name","content":"طقس بكره"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"index, follow, max-image-preview:large"}],["$","meta","5",{"name":"geo.region","content":"EG"}],["$","meta","6",{"name":"geo.placename","content":"Egypt"}],["$","link","7",{"rel":"canonical","href":"https://weather.awalsoft.com/2027-01-04"}],["$","meta","8",{"name":"google-site-verification","content":"coUwbK6i8cxw9jfRzaqaup8KZlPCU1aOlwOU-RS084c"}],["$","meta","9",{"name":"google-site-verification","content":"google2d1ab6f791d63abb"}],["$","meta","10",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","11",{"name":"apple-mobile-web-app-title","content":"طقس بكره"}],["$","meta","12",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","meta","13",{"property":"og:title","content":"طقس بكره الاثنين 4 يناير 2027 — توقعات كل محافظات مصر"}],["$","meta","14",{"property":"og:description","content":"صفحة الاثنين 4 يناير 2027: لم تصل البيانات بعد. وآخر يوم لدينا بياناته: الأحد 3 يناير 2027."}],["$","meta","15",{"property":"og:url","content":"https://weather.awalsoft.com/2027-01-04"}],["$","meta","16",{"property":"og:locale","content":"ar_EG"}],["$","meta","17",{"property":"og:type","content":"article"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"طقس بكره الاثنين 4 يناير 2027 — توقعات كل محافظات مصر"}],["$","meta","20",{"name":"twitter:description","content":"صفحة الاثنين 4 يناير 2027: لم تصل البيانات بعد. وآخر يوم لدينا بياناته: الأحد 3 يناير 2027."}],["$","meta","21",{"name":"twitter:image","content":"https://weather.awalsoft.com/card.jpg"}],["$","link","22",{"rel":"icon","href":"/favicon.ico","sizes":"any","type":"image/x-icon"}],["$","link","23",{"rel":"icon","href":"/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","24",{"rel":"icon","href":"/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","25",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180","type":"image/png"}],["$","$L18","26",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$9"}},"u":"$@1a","b":"uHNMrU5hedmr6qwxBm4py"}
+12:null
+1a:true
+9:300
+9:C
+7:"$undefined"
+19:"$undefined"
+13:"$undefined"

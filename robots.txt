@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://weather.awalsoft.com
+Sitemap: https://weather.awalsoft.com/sitemap.xml

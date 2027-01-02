@@ -1,0 +1,58 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+10:"/_next/static/chunks/21ts0c8tyl76z.js"
+11:"/_next/static/chunks/2dn-qm3_qm--g.js"
+12:I[22016,["$10","$11"],""]
+17:"ViewportBoundary"
+18:I[97367,["$4"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$4"],"$19"]
+1b:"$Sreact.suspense"
+1c:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:T4c7,METAR HELX 182200Z 18004KT CAVOK 12/05 Q1023 NOSIG
+METAR HELX 182300Z 17003KT CAVOK 11/05 Q1023 NOSIG
+METAR HELX 190000Z 15003KT CAVOK 10/04 Q1023 NOSIG
+METAR HELX 190100Z 00000KT CAVOK 09/04 Q1023 NOSIG
+METAR HELX 190200Z 00000KT CAVOK 09/04 Q1023 NOSIG
+METAR HELX 190300Z 00000KT CAVOK 09/03 Q1023 NOSIG
+METAR HELX 190400Z 00000KT CAVOK 08/03 Q1023 NOSIG
+METAR HELX 190500Z 00000KT CAVOK 09/03 Q1024 NOSIG
+METAR HELX 190600Z 00000KT CAVOK 11/03 Q1025 NOSIG
+METAR HELX 190700Z 00000KT CAVOK 14/05 Q1026 NOSIG
+METAR HELX 190800Z 09003KT CAVOK 16/06 Q1026 NOSIG
+METAR HELX 190900Z 36003KT CAVOK 18/07 Q1025 NOSIG
+METAR HELX 191000Z 01003KT CAVOK 19/07 Q1024 NOSIG
+METAR HELX 191100Z 01005KT CAVOK 20/07 Q1023 NOSIG
+METAR HELX 191200Z 01004KT CAVOK 22/07 Q1022 NOSIG
+METAR HELX 191300Z 04010KT CAVOK 23/06 Q1022 NOSIG
+METAR HELX 191400Z 03010KT CAVOK 23/07 Q1022 NOSIG
+METAR HELX 191500Z 02003KT CAVOK 22/06 Q1022 NOSIG
+METAR HELX 191600Z 03002KT CAVOK 20/05 Q1022 NOSIG
+METAR HELX 191700Z 01003KT CAVOK 18/04 Q1023 NOSIG
+METAR HELX 191800Z 06002KT CAVOK 17/04 Q1023 NOSIG
+METAR HELX 191900Z 07003KT CAVOK 16/04 Q1023 NOSIG
+METAR HELX 192000Z 08002KT CAVOK 15/03 Q1024 NOSIG
+METAR HELX 192100Z 00000KT CAVOK 14/05 Q1023 NOSIGe:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"className":"home2","children":[["$","section",null,{"className":"card-answer","children":[["$","h1",null,{"className":"hero-date","children":["حالة: ","الأقصر"," · ","2026-12-19"]}],["$","div",null,{"className":"hero-num","children":["-11",["$","span",null,{"className":"u","children":"كم/س"}]]}],["$","p",null,{"className":"hero-cap","children":["الفرق بين توقع ","ECMWF"," لـ","الريح"," وقراءة محطة ","الأقصر"," في اليوم ده. الحالة دي إصابة ضايعة، وفيها السبب مكتوب تحتها."]}]]}],["$","div",null,{"className":"block","children":[["$","h2",null,{"children":"ما قلناه، وما حدث"}],["$","div",null,{"className":"card","children":[["$","div",null,{"className":"stat","children":[["$","div",null,{"className":"stat-label","children":["ما قلناه (","ECMWF",")"]}],["$","div",null,{"className":"stat-note","children":"8 كم/س"}]]}],["$","div",null,{"className":"stat","children":[["$","div",null,{"className":"stat-label","children":"ما أرسلته المحطة"}],["$","div",null,{"className":"stat-note","children":"19 كم/س"}]]}],["$","div",null,{"className":"stat","children":[["$","div",null,{"className":"stat-label","children":"المعيار الذي حوسبنا به"}],["$","div",null,{"className":"stat-note","children":"إصابة لو الفرق بين أعلى ريح في التوقع وأعلى ريح في القراءة 10 كم/س أو أقل"}]]}]]}]]}],["$","div",null,{"className":"block","children":[["$","h2",null,{"children":"السبب"}],["$","div",null,{"className":"lab-cause source","children":[["$","div",null,{"className":"lab-tag-row","children":[["$","span",null,{"className":"lab-tag source","children":"مش تحت إيدينا"}],["$","b",null,{"children":"النموذج التاني جابها"}]]}],["$","p",null,{"children":"على نفس المحطة ونفس اليوم، GFS كان فرقه 5، ونحن نحاسب النموذج الذي أخفق هنا. أي أن النموذجين لم يتفقا في هذا اليوم، والفرق ليس في المحطة."}]]}]]}],["$","div",null,{"className":"block","children":[["$","h2",null,{"children":"قراءات اليوم زي ما المحطة بعتتها"}],["$","p",null,{"className":"lede","children":"دي القراءات الخام كلها، من غير أي تعديل. الرقم أعلاه محسوب من السطور دي بالظبط."}],["$","pre",null,{"className":"lab-raw","children":"$f"}]]}],["$","div",null,{"className":"block","children":[["$","h2",null,{"children":"إزاي تتحقق بنفسك"}],["$","p",null,{"className":"source","children":["السجل الخام كله على ",["$","$L12",null,{"href":"/accuracy","children":"صفحة السجل"}],". قراءات المحطة من شبكة METAR الرسمية على"," ",["$","code",null,{"children":["aviationweather.gov/api/data/metar?ids=","HELX"]}],"، والتوقع من أرشيف التوقعات السابقة (previous_day1) لنفس نقطة المحطة عن طريق Open-Meteo. الهاش والمعايير على"," ","$L13","."]}]]}]]}],["$L14"],"$L15"]}],"p":"$@16","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"id","t":"d","k":"helx-2026-12-19-wind-ecmwf","s":[]},"h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"case","h":262240,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"accuracy","h":262208,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(eg)","h":262192,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f1e6","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0d1a17","media":"(prefers-color-scheme: dark)"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"حالة: الأقصر · 2026-12-19 · الريح | طقس بكره"}],["$","meta","1",{"name":"description","content":"توقع ECMWF والقراءة التي أرسلتها المحطة في 2026-12-19، والفرق، والسبب."}],["$","meta","2",{"name":"application-name","content":"طقس بكره"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"index, follow, max-image-preview:large"}],["$","meta","5",{"name":"geo.region","content":"EG"}],["$","meta","6",{"name":"geo.placename","content":"Egypt"}],["$","link","7",{"rel":"canonical","href":"https://weather.awalsoft.com/accuracy/case/helx-2026-12-19-wind-ecmwf"}],["$","meta","8",{"name":"google-site-verification","content":"coUwbK6i8cxw9jfRzaqaup8KZlPCU1aOlwOU-RS084c"}],["$","meta","9",{"name":"google-site-verification","content":"google2d1ab6f791d63abb"}],["$","meta","10",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","11",{"name":"apple-mobile-web-app-title","content":"طقس بكره"}],["$","meta","12",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","meta","13",{"property":"og:title","content":"طقس بكره — توقعات طقس بكره في كل محافظات مصر"}],["$","meta","14",{"property":"og:description","content":"توقعات طقس بكره لكل محافظة، من بيان هيئة الأرصاد الجوية مقارنة بالنماذج العالمية."}],["$","meta","15",{"property":"og:url","content":"https://weather.awalsoft.com"}],["$","meta","16",{"property":"og:site_name","content":"طقس بكره"}],["$","meta","17",{"property":"og:locale","content":"ar_EG"}],["$","meta","18",{"property":"og:image","content":"https://weather.awalsoft.com/card.jpg"}],["$","meta","19",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","20",{"property":"og:image:width","content":"1080"}],["$","meta","21",{"property":"og:image:height","content":"1080"}],["$","meta","22",{"property":"og:image:alt","content":"طقس بكره — كارت اليوم"}],["$","meta","23",{"property":"og:type","content":"website"}],["$","meta","24",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","25",{"name":"twitter:title","content":"طقس بكره — توقعات طقس بكره في كل محافظات مصر"}],["$","meta","26",{"name":"twitter:description","content":"توقعات طقس بكره لكل محافظة، من بيان هيئة الأرصاد الجوية مقارنة بالنماذج العالمية."}],["$","meta","27",{"name":"twitter:image","content":"https://weather.awalsoft.com/card.jpg"}],["$","link","28",{"rel":"icon","href":"/favicon.ico","sizes":"any","type":"image/x-icon"}],["$","link","29",{"rel":"icon","href":"/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","30",{"rel":"icon","href":"/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","31",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180","type":"image/png"}],["$","$L1c","32",{}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$9"}},"u":"$@1e","b":"uHNMrU5hedmr6qwxBm4py"}
+1f:I[97367,["$4"],"OutletBoundary"]
+13:["$","$L12",null,{"href":"/accuracy","children":"صفحة السجل"}]
+14:["$","script","script-0",{"src":"/_next/static/chunks/2dn-qm3_qm--g.js","async":true}]
+15:["$","$L1f",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+1e:true
+9:300
+20:null
+9:C
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1d:"$undefined"
+16:"$undefined"

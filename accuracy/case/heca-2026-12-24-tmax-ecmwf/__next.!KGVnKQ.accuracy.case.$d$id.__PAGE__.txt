@@ -1,0 +1,82 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+14:"ViewportBoundary"
+15:I[97367,["$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4"],"$16"]
+18:"$Sreact.suspense"
+19:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+f:Taef,METAR HECA 232200Z 12003KT 1600 HZ NSC 16/01 Q1015 NOSIG
+METAR HECA 232230Z VRB03KT 1600 HZ NSC 17/M04 Q1015 NOSIG
+METAR HECA 232300Z VRB02KT 2000 HZ NSC 17/M05 Q1015 NOSIG
+METAR HECA 232330Z 15009KT 2000 HZ NSC 17/M05 Q1015 NOSIG
+METAR HECA 240000Z 16009KT 4000 HZ NSC 17/M05 Q1014 NOSIG
+METAR HECA 240030Z 15009KT 6000 NSC 17/M04 Q1014 NOSIG
+METAR HECA 240100Z 15008KT 8000 NSC 17/M04 Q1014 NOSIG
+METAR HECA 240130Z 15010KT 8000 NSC 17/M02 Q1014 NOSIG
+METAR HECA 240200Z 14009KT CAVOK 18/M02 Q1014 NOSIG
+METAR HECA 240230Z VRB02KT CAVOK 16/M02 Q1014 NOSIG
+METAR HECA 240300Z 15006KT CAVOK 17/M00 1014
+METAR HECA 240330Z 15004KT CAVOK 19/M01 Q1014 NOSIG
+METAR HECA 240400Z 00000KT CAVOK 17/M01 Q1015 NOSIG
+METAR HECA 240430Z 11003KT 070V140 CAVOK 19/M03 Q1015 NOSIG
+METAR HECA 240500Z 12004KT CAVOK 19/M03 Q1015 NOSIG
+METAR HECA 240530Z 11005KT CAVOK 17/M02 Q1015 NOSIG
+METAR HECA 240600Z 27002KT 3000 HZ NSC 18/M01 Q1015 NOSIG
+METAR HECA 240630Z VRB02KT 3000 HZ NSC 17/M01 Q1016 NOSIG
+METAR HECA 240700Z 15004KT 3000 HZ NSC 22/M01 Q1016 NOSIG
+METAR HECA 240730Z VRB01KT 3000 HZ NSC 21/02 Q1016 NOSIG
+METAR HECA 240800Z 29004KT 3000 HZ FEW025 SCT070 22/01 Q1016 NOSIG
+METAR HECA 240830Z 26003KT 3000 HZ FEW025 SCT070 23/02 Q1016 NOSIG
+METAR HECA 240900Z 23003KT 3000 HZ NSC 25/M01 Q1015 NOSIG
+METAR HECA 240930Z VRB03KT 2500 HZ NSC 27/M03 Q1015 NOSIG
+METAR HECA 241000Z 16004KT 120V190 2500 HZ NSC 28/M03 Q1015 NOSIG
+METAR HECA 241030Z 16007KT 120V180 4000 HZ NSC 29/M03 Q1014 NOSIG
+METAR HECA 241100Z 17006KT 130V190 4000 HZ NSC 29/M03 Q1014
+METAR HECA 241130Z 18005KT 130V220 4000 HZ NSC 30/M03 Q1013 NOSIG
+METAR HECA 241200Z 19009KT 4000 HZ NSC 31/M04 Q1013 NOSIG
+METAR HECA 241230Z 17009KT 4000 HZ NSC 31/M04 Q1013 NOSIG
+METAR HECA 241300Z 18008 150V210KT 3000 HZ NSC 31/M03 Q1013
+METAR HECA 241330Z 31006KT 3000 HZ NSC 28/01 Q1013 TEMPO 4000
+METAR HECA 241400Z 31008G16KT 3000 HZ NSC 28/02 Q1013 TEMPO 4000
+METAR HECA 241430Z 31002KT 2000 HZ NSC 27/01 Q1013 TEMPO 4000
+METAR HECA 241500Z 07006KT 2000 HZ NSC 26/01 Q1012 NOSIG
+METAR HECA 241530Z 09005KT 040V110 2000 HZ NSC 26/00 Q1012 NOSIG
+METAR HECA 241600Z 14003KT 090V180 3000 HZ NSC 24/00 Q1013 NOSIG
+METAR HECA 241630Z 16005KT 3000 HZ NSC 24/01 Q1013 NOSIG
+METAR HECA 241700Z 14005KT 3000 HZ NSC 25/01 Q1013 NOSIG
+METAR HECA 241730Z 14005KT 3000 HZ NSC 23/01 Q1014 NOSIG
+METAR HECA 241800Z 14006KT 3000 HZ NSC 23/02 Q1014 NOSIG
+METAR HECA 241830Z 15007KT 5000 HZ NSC 21/03 Q1014 BECMG 6000
+METAR HECA 241900Z 15007KT 5000 HZ NSC 21/03 Q1014 BECMG 6000
+METAR HECA 241930Z 14009KT 6000 NSC 22/04 Q1014 NOSIG
+METAR HECA 242000Z 14009KT 6000 NSC 23/04 Q1014 NOSIG
+METAR HECA 242030Z 15009KT 6000 NSC 21/04 Q1014 NOSIG
+METAR HECA 242100Z 16009KT 4000 HZ NSC 21/05 Q1014 TEMPO 3000
+METAR HECA 242130Z 15009KT 4000 HZ NSC 21/04 Q1014 TEMPO 3000e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"className":"home2","children":[["$","section",null,{"className":"card-answer","children":[["$","h1",null,{"className":"hero-date","children":["حالة: ","القاهرة"," · ","2026-12-24"]}],["$","div",null,{"className":"hero-num","children":["-3.3",["$","span",null,{"className":"u","children":"°"}]]}],["$","p",null,{"className":"hero-cap","children":["الفرق بين توقع ","ECMWF"," لـ","العظمى"," وقراءة محطة ","القاهرة"," في اليوم ده. الحالة دي إصابة ضايعة، وفيها السبب مكتوب تحتها."]}]]}],["$","div",null,{"className":"block","children":[["$","h2",null,{"children":"ما قلناه، وما حدث"}],["$","div",null,{"className":"card","children":[["$","div",null,{"className":"stat","children":[["$","div",null,{"className":"stat-label","children":["ما قلناه (","ECMWF",")"]}],["$","div",null,{"className":"stat-note","children":"27.7°"}]]}],["$","div",null,{"className":"stat","children":[["$","div",null,{"className":"stat-label","children":"ما أرسلته المحطة"}],["$","div",null,{"className":"stat-note","children":"31°"}]]}],["$","div",null,{"className":"stat","children":[["$","div",null,{"className":"stat-label","children":"المعيار الذي حوسبنا به"}],["$","div",null,{"className":"stat-note","children":"إصابة لو الفرق بين توقع العظمى والقراءة 2° أو أقل"}]]}]]}]]}],["$","div",null,{"className":"block","children":[["$","h2",null,{"children":"السبب"}],["$","div",null,{"className":"lab-cause source","children":[["$","div",null,{"className":"lab-tag-row","children":[["$","span",null,{"className":"lab-tag source","children":"مش تحت إيدينا"}],["$","b",null,{"children":"المحطة بعيدة عن النقطة"}]]}],["$","p",null,{"children":"المحطة التي تحكم على هذا المكان بعيدة 75 كم، وهذا ما يُقاس عليه. والرقم ليس رقم المكان نفسه."}]]}]]}],["$","div",null,{"className":"block","children":[["$","h2",null,{"children":"قراءات اليوم زي ما المحطة بعتتها"}],["$","p",null,{"className":"lede","children":"دي القراءات الخام كلها، من غير أي تعديل. الرقم أعلاه محسوب من السطور دي بالظبط."}],["$","pre",null,{"className":"lab-raw","children":"$f"}]]}],"$L10"]}],["$L11"],"$L12"]}],"p":"$@13","v":null,"s":"$9"}}]]
+c:[["children",{"s":{"n":"id","t":"d","k":"heca-2026-12-24-tmax-ecmwf","s":[]},"h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$8","s":"$9"},"c":"$Qe"}]]
+a:[["children",{"s":"case","h":262240,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"accuracy","h":262208,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(eg)","h":262192,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f1e6","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0d1a17","media":"(prefers-color-scheme: dark)"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"حالة: القاهرة · 2026-12-24 · العظمى | طقس بكره"}],["$","meta","1",{"name":"description","content":"توقع ECMWF والقراءة التي أرسلتها المحطة في 2026-12-24، والفرق، والسبب."}],["$","meta","2",{"name":"application-name","content":"طقس بكره"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"index, follow, max-image-preview:large"}],["$","meta","5",{"name":"geo.region","content":"EG"}],["$","meta","6",{"name":"geo.placename","content":"Egypt"}],["$","link","7",{"rel":"canonical","href":"https://weather.awalsoft.com/accuracy/case/heca-2026-12-24-tmax-ecmwf"}],["$","meta","8",{"name":"google-site-verification","content":"coUwbK6i8cxw9jfRzaqaup8KZlPCU1aOlwOU-RS084c"}],["$","meta","9",{"name":"google-site-verification","content":"google2d1ab6f791d63abb"}],["$","meta","10",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","11",{"name":"apple-mobile-web-app-title","content":"طقس بكره"}],["$","meta","12",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","meta","13",{"property":"og:title","content":"طقس بكره — توقعات طقس بكره في كل محافظات مصر"}],["$","meta","14",{"property":"og:description","content":"توقعات طقس بكره لكل محافظة، من بيان هيئة الأرصاد الجوية مقارنة بالنماذج العالمية."}],["$","meta","15",{"property":"og:url","content":"https://weather.awalsoft.com"}],["$","meta","16",{"property":"og:site_name","content":"طقس بكره"}],["$","meta","17",{"property":"og:locale","content":"ar_EG"}],["$","meta","18",{"property":"og:image","content":"https://weather.awalsoft.com/card.jpg"}],["$","meta","19",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","20",{"property":"og:image:width","content":"1080"}],["$","meta","21",{"property":"og:image:height","content":"1080"}],["$","meta","22",{"property":"og:image:alt","content":"طقس بكره — كارت اليوم"}],["$","meta","23",{"property":"og:type","content":"website"}],["$","meta","24",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","25",{"name":"twitter:title","content":"طقس بكره — توقعات طقس بكره في كل محافظات مصر"}],["$","meta","26",{"name":"twitter:description","content":"توقعات طقس بكره لكل محافظة، من بيان هيئة الأرصاد الجوية مقارنة بالنماذج العالمية."}],["$","meta","27",{"name":"twitter:image","content":"https://weather.awalsoft.com/card.jpg"}],["$","link","28",{"rel":"icon","href":"/favicon.ico","sizes":"any","type":"image/x-icon"}],["$","link","29",{"rel":"icon","href":"/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","30",{"rel":"icon","href":"/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","31",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180","type":"image/png"}],["$","$L19","32",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$9"}},"u":"$@1b","b":"uHNMrU5hedmr6qwxBm4py"}
+1c:"/_next/static/chunks/21ts0c8tyl76z.js"
+1d:"/_next/static/chunks/2dn-qm3_qm--g.js"
+1e:I[22016,["$1c","$1d"],""]
+1f:I[97367,["$4"],"OutletBoundary"]
+10:["$","div",null,{"className":"block","children":[["$","h2",null,{"children":"إزاي تتحقق بنفسك"}],["$","p",null,{"className":"source","children":["السجل الخام كله على ",["$","$L1e",null,{"href":"/accuracy","children":"صفحة السجل"}],". قراءات المحطة من شبكة METAR الرسمية على"," ",["$","code",null,{"children":["aviationweather.gov/api/data/metar?ids=","HECA"]}],"، والتوقع من أرشيف التوقعات السابقة (previous_day1) لنفس نقطة المحطة عن طريق Open-Meteo. الهاش والمعايير على"," ",["$","$L1e",null,{"href":"/accuracy","children":"صفحة السجل"}],"."]}]]}]
+11:["$","script","script-0",{"src":"/_next/static/chunks/2dn-qm3_qm--g.js","async":true}]
+12:["$","$L1f",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+1b:true
+9:300
+20:null
+9:C
+d:"$undefined"
+b:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+13:"$undefined"

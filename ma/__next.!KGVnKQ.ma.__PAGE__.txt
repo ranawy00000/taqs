@@ -1,0 +1,27 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/_next/static/chunks/21ts0c8tyl76z.js"
+c:I[22016,["$b"],""]
+d:I[97367,["$4"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$4"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$4"],"$13"]
+15:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"className":"home2","children":["$","section",null,{"className":"card-answer","children":[["$","h1",null,{"className":"hero-date","children":"المغرب"}],["$","p",null,{"className":"hero-cap","children":"بترجع قريب."}],["$","p",null,{"children":"صفحة المغرب مش في النسخة الحالية: النسخة دي ستاتيك وبتعرض محافظات مصر من لقطة محفوظة. الدولة دي هترجع أول ما يبقى عندنا لقطة محفوظة ليها — مش هنعرض أرقام قديمة على إنها اليوم."}],["$","p",null,{"children":["$","$Lc",null,{"href":"/","children":"توقعات بكره لكل محافظات مصر"}]}]]}]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$9"}}]]
+2:[["children",{"s":"ma","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(eg)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f1e6","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0d1a17","media":"(prefers-color-scheme: dark)"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"صفحة المغرب — بترجع قريب | طقس بكره"}],["$","meta","1",{"name":"description","content":"صفحة المغرب مش في النسخة الحالية من الموقع."}],["$","meta","2",{"name":"application-name","content":"طقس بكره"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, follow"}],["$","meta","5",{"name":"geo.region","content":"EG"}],["$","meta","6",{"name":"geo.placename","content":"Egypt"}],["$","link","7",{"rel":"canonical","href":"https://weather.awalsoft.com/ma"}],["$","meta","8",{"name":"google-site-verification","content":"coUwbK6i8cxw9jfRzaqaup8KZlPCU1aOlwOU-RS084c"}],["$","meta","9",{"name":"google-site-verification","content":"google2d1ab6f791d63abb"}],["$","meta","10",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","11",{"name":"apple-mobile-web-app-title","content":"طقس بكره"}],["$","meta","12",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","meta","13",{"property":"og:title","content":"طقس بكره — توقعات طقس بكره في كل محافظات مصر"}],["$","meta","14",{"property":"og:description","content":"توقعات طقس بكره لكل محافظة، من بيان هيئة الأرصاد الجوية مقارنة بالنماذج العالمية."}],["$","meta","15",{"property":"og:url","content":"https://weather.awalsoft.com"}],["$","meta","16",{"property":"og:site_name","content":"طقس بكره"}],["$","meta","17",{"property":"og:locale","content":"ar_EG"}],["$","meta","18",{"property":"og:image","content":"https://weather.awalsoft.com/card.jpg"}],["$","meta","19",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","20",{"property":"og:image:width","content":"1080"}],["$","meta","21",{"property":"og:image:height","content":"1080"}],["$","meta","22",{"property":"og:image:alt","content":"طقس بكره — كارت اليوم"}],["$","meta","23",{"property":"og:type","content":"website"}],["$","meta","24",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","25",{"name":"twitter:title","content":"طقس بكره — توقعات طقس بكره في كل محافظات مصر"}],["$","meta","26",{"name":"twitter:description","content":"توقعات طقس بكره لكل محافظة، من بيان هيئة الأرصاد الجوية مقارنة بالنماذج العالمية."}],["$","meta","27",{"name":"twitter:image","content":"https://weather.awalsoft.com/card.jpg"}],["$","link","28",{"rel":"icon","href":"/favicon.ico","sizes":"any","type":"image/x-icon"}],["$","link","29",{"rel":"icon","href":"/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","30",{"rel":"icon","href":"/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","31",{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png","sizes":"180x180","type":"image/png"}],["$","$L15","32",{}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$9"}},"u":"$@17","b":"uHNMrU5hedmr6qwxBm4py"}
+f:null
+17:true
+9:300
+9:C
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"
