@@ -1,0 +1,5 @@
+:HL["/taqs/_next/static/chunks/0gjemxqgya_28.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"farm","h":64,"c":"$Q3"}]]
+1:[["children",{"s":"(eg)","h":48,"c":"$Q2"}]]
+0:{"b":"6GahvShV_b8q8Ti-Nu4EP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

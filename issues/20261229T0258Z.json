@@ -1,0 +1,1647 @@
+{
+  "schema": 1,
+  "id": "20261229T0258Z",
+  "issued_at": "2026-12-29T02:58:56.208Z",
+  "target_date": "2026-12-30",
+  "prev_hash": "a8b6d9146af08562b7155d7814d4ffae9c41e10b4de6ef64188ad1c79c28f551",
+  "payload_hash": "4ab1bf9ae95d64e484b20359f746ee16e1dd486ab211cb575d1dd7d09a8a62c8",
+  "hash_rule": "sha256(canonical JSON of payload: sorted keys, no whitespace, UTF-8)",
+  "payload": {
+    "schema": 1,
+    "issued_at": "2026-12-29T02:58:56.208Z",
+    "target_date": "2026-12-30",
+    "post_text": "بكره الأربعاء 30 ديسمبر\n\nتنبيه شبورة بكره: من 3 إلى 9 على بعض الطرق.\nتنبيه أمطار بكره: شمال سيناء 62% — وفي فرص أقل في الدقهلية · البحيرة · بورسعيد.\n\nالإسكندرية: العظمى 17°، الصغرى 11°. فيه مطر طول اليوم — احتمال 89%.\nالقاهرة: العظمى 19°، الصغرى 10°.\nأعلى عظمى 23° في جنوب سيناء.\nالجو مائل للبرودة نهارًا وبارد ليلًا على أغلب الأنحاء.\nالنسب اللي مش مكتوبة معناها إن المصادر ما بندتش نسبة أمطار.\nالعظمى والصغرى من بيان الأرصاد (من الأحد 27 إلى الخميس 31 ديسمبر 2026)، نُقل عن الأسبوع، أول ما قرأناه 26 ديسمبر. الأمطار من موديل ECMWF على نقطة المدينة.\n\nالتفاصيل لكل محافظة: https://ranawy00000.github.io/taqs/2026-12-30?utm_source=telegram&utm_medium=channel&utm_campaign=daily&utm_content=2026-12-30",
+    "bulletin": {
+      "period_label_ar": "بيان من الأحد 27 إلى الخميس 31 ديسمبر 2026",
+      "first_seen_date": "2026-12-26",
+      "first_seen_line_ar": "أول ما قرأناه 26 ديسمبر",
+      "source_article_date": "2026-12-26",
+      "issue_date": "2026-12-26",
+      "outlet_ar": "الأسبوع",
+      "repaired_days": {},
+      "daily_table_issue_date": "2026-12-26",
+      "daily_table_period_ar": "بيان من الأحد 27 إلى الخميس 31 ديسمبر 2026",
+      "newest_issue": null
+    },
+    "bulletin_read": {
+      "target_date": "2026-12-30",
+      "attempt": {
+        "at": "2026-12-29T02:58:20.612Z",
+        "ok": false,
+        "candidates": 2,
+        "live_candidates": 1,
+        "adopted_issue_date": "2026-12-26",
+        "adopted_outlet_ar": "الأسبوع",
+        "adopted_live": false,
+        "reason": "live_not_adopted live=1 stored=2026-12-26 target=2026-12-30"
+      },
+      "attempts": 1,
+      "hits": 1,
+      "failed": 0,
+      "since": "2026-12-29T02:58:20.612Z",
+      "until": "2026-12-29T02:58:20.612Z",
+      "note_ar": "حقل attempt هو القراءة اللي بنت الإصدار ده بالظبط: نجحت حي ولا لأ، وكام لينك اتجرّب، وكل مصدر رجّع إيه — كود الرد (زي 403)، أو صفحة من غير جدول (no_table)، أو جدول ناقص (incomplete)، أو stored_fresh (المتخزن لسه في يوم إصداره فمفيش قراءة حية)، أو memo (نفس النسخة قرأت قبل دقايق). أرقام attempts/hits/failed عدّاد نسخة الكود اللي ردّت على الطلب ده بس، وبتتصفّر كل ما النسخة تقوم؛ الرقم اللي بيتقفل في الإصدار ويُحتجّ بيه هو attempt.",
+      "attempts_list": [
+        {
+          "at": "2026-12-29T02:58:20.612Z",
+          "ok": false,
+          "candidates": 2,
+          "live_candidates": 1,
+          "adopted_issue_date": "2026-12-26",
+          "adopted_outlet_ar": "الأسبوع",
+          "adopted_live": false,
+          "reason": "live_not_adopted live=1 stored=2026-12-26 target=2026-12-30"
+        }
+      ],
+      "corrections": []
+    },
+    "governorates": [
+      {
+        "slug": "alexandria",
+        "name": "الإسكندرية",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "condition_ar": "رذاذ",
+        "rain_chance_pct": 89,
+        "rain_mm": 5.7,
+        "wind_kmh": 17.2,
+        "gust_kmh": 35.3,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 17.9,
+          "gfs_max_c": 17.7,
+          "ecmwf_rain_pct": 89,
+          "gfs_rain_pct": 68
+        }
+      },
+      {
+        "slug": "aswan",
+        "name": "أسوان",
+        "zone": "upper-south",
+        "max_c": 22,
+        "min_c": 8,
+        "condition_ar": "رذاذ خفيف",
+        "rain_chance_pct": 4,
+        "rain_mm": 0,
+        "wind_kmh": 19.2,
+        "gust_kmh": 34.2,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 20.7,
+          "gfs_max_c": 20.6,
+          "ecmwf_rain_pct": 4,
+          "gfs_rain_pct": 10
+        }
+      },
+      {
+        "slug": "asyut",
+        "name": "أسيوط",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "condition_ar": "غائم",
+        "rain_chance_pct": 0,
+        "rain_mm": 0,
+        "wind_kmh": 14.8,
+        "gust_kmh": 30.2,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 20,
+          "gfs_max_c": 18.5,
+          "ecmwf_rain_pct": 0,
+          "gfs_rain_pct": 0
+        }
+      },
+      {
+        "slug": "beheira",
+        "name": "البحيرة",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "condition_ar": "رذاذ خفيف",
+        "rain_chance_pct": 49,
+        "rain_mm": 1.6,
+        "wind_kmh": 9.2,
+        "gust_kmh": 24.8,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 19.1,
+          "gfs_max_c": 18.8,
+          "ecmwf_rain_pct": 49,
+          "gfs_rain_pct": 56
+        }
+      },
+      {
+        "slug": "beni-suef",
+        "name": "بني سويف",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "condition_ar": "غائم",
+        "rain_chance_pct": 0,
+        "rain_mm": 0,
+        "wind_kmh": 10.8,
+        "gust_kmh": 25.2,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 20.7,
+          "gfs_max_c": 18.9,
+          "ecmwf_rain_pct": 0,
+          "gfs_rain_pct": 0
+        }
+      },
+      {
+        "slug": "cairo",
+        "name": "القاهرة",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "condition_ar": "غائم",
+        "rain_chance_pct": 2,
+        "rain_mm": 0,
+        "wind_kmh": 7,
+        "gust_kmh": 23,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 19.6,
+          "gfs_max_c": 19.3,
+          "ecmwf_rain_pct": 2,
+          "gfs_rain_pct": 3
+        }
+      },
+      {
+        "slug": "dakahlia",
+        "name": "الدقهلية",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "condition_ar": "رذاذ خفيف",
+        "rain_chance_pct": 49,
+        "rain_mm": 0.6,
+        "wind_kmh": 11.2,
+        "gust_kmh": 26.3,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 20.5,
+          "gfs_max_c": 18.9,
+          "ecmwf_rain_pct": 49,
+          "gfs_rain_pct": 36
+        }
+      },
+      {
+        "slug": "damietta",
+        "name": "دمياط",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "condition_ar": "رذاذ خفيف",
+        "rain_chance_pct": 27,
+        "rain_mm": 0.3,
+        "wind_kmh": 13.4,
+        "gust_kmh": 28.8,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 20.4,
+          "gfs_max_c": 17.5,
+          "ecmwf_rain_pct": 27,
+          "gfs_rain_pct": 84
+        }
+      },
+      {
+        "slug": "fayoum",
+        "name": "الفيوم",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "condition_ar": "غائم",
+        "rain_chance_pct": 0,
+        "rain_mm": 0,
+        "wind_kmh": 10.5,
+        "gust_kmh": 27.4,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 20.1,
+          "gfs_max_c": 18.7,
+          "ecmwf_rain_pct": 0,
+          "gfs_rain_pct": 0
+        }
+      },
+      {
+        "slug": "gharbia",
+        "name": "الغربية",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "condition_ar": "رذاذ خفيف",
+        "rain_chance_pct": 31,
+        "rain_mm": 1.4,
+        "wind_kmh": 10.8,
+        "gust_kmh": 22,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 18.9,
+          "gfs_max_c": 18.6,
+          "ecmwf_rain_pct": 31,
+          "gfs_rain_pct": 15
+        }
+      },
+      {
+        "slug": "giza",
+        "name": "الجيزة",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "condition_ar": "غائم",
+        "rain_chance_pct": 2,
+        "rain_mm": 0,
+        "wind_kmh": 7,
+        "gust_kmh": 23,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 19.6,
+          "gfs_max_c": 19.7,
+          "ecmwf_rain_pct": 2,
+          "gfs_rain_pct": 3
+        }
+      },
+      {
+        "slug": "ismailia",
+        "name": "الإسماعيلية",
+        "zone": "canal-sinai",
+        "max_c": 19.2,
+        "min_c": 10.9,
+        "condition_ar": "رذاذ خفيف",
+        "rain_chance_pct": 35,
+        "rain_mm": 0.9,
+        "wind_kmh": 10.1,
+        "gust_kmh": 22,
+        "temps_source": "model_point",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 19.2,
+          "gfs_max_c": 17.4,
+          "ecmwf_rain_pct": 35,
+          "gfs_rain_pct": 6
+        }
+      },
+      {
+        "slug": "kafr-el-sheikh",
+        "name": "كفر الشيخ",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "condition_ar": "رذاذ خفيف",
+        "rain_chance_pct": 33,
+        "rain_mm": 1.2,
+        "wind_kmh": 11.5,
+        "gust_kmh": 25.9,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 19.9,
+          "gfs_max_c": 18,
+          "ecmwf_rain_pct": 33,
+          "gfs_rain_pct": 43
+        }
+      },
+      {
+        "slug": "luxor",
+        "name": "الأقصر",
+        "zone": "upper-south",
+        "max_c": 22,
+        "min_c": 8,
+        "condition_ar": "غائم",
+        "rain_chance_pct": 0,
+        "rain_mm": 0,
+        "wind_kmh": 15.7,
+        "gust_kmh": 27.7,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 21.3,
+          "gfs_max_c": 20,
+          "ecmwf_rain_pct": 0,
+          "gfs_rain_pct": 0
+        }
+      },
+      {
+        "slug": "matrouh",
+        "name": "مطروح",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "condition_ar": "رذاذ خفيف",
+        "rain_chance_pct": 9,
+        "rain_mm": 0.1,
+        "wind_kmh": 18.2,
+        "gust_kmh": 33.8,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 18.7,
+          "gfs_max_c": 16.9,
+          "ecmwf_rain_pct": 9,
+          "gfs_rain_pct": 10
+        }
+      },
+      {
+        "slug": "menoufia",
+        "name": "المنوفية",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "condition_ar": "رذاذ خفيف",
+        "rain_chance_pct": 17,
+        "rain_mm": 0.7,
+        "wind_kmh": 8.9,
+        "gust_kmh": 22,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 19.1,
+          "gfs_max_c": 19.5,
+          "ecmwf_rain_pct": 17,
+          "gfs_rain_pct": 3
+        }
+      },
+      {
+        "slug": "minya",
+        "name": "المنيا",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "condition_ar": "غائم",
+        "rain_chance_pct": 0,
+        "rain_mm": 0,
+        "wind_kmh": 11.1,
+        "gust_kmh": 25.2,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 20.4,
+          "gfs_max_c": 18.5,
+          "ecmwf_rain_pct": 0,
+          "gfs_rain_pct": 0
+        }
+      },
+      {
+        "slug": "new-valley",
+        "name": "الوادي الجديد",
+        "zone": "new-valley",
+        "max_c": 19.5,
+        "min_c": 6.7,
+        "condition_ar": "غائم",
+        "rain_chance_pct": 0,
+        "rain_mm": 0,
+        "wind_kmh": 14.4,
+        "gust_kmh": 28.4,
+        "temps_source": "model_point",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 19.5,
+          "gfs_max_c": 18.6,
+          "ecmwf_rain_pct": 0,
+          "gfs_rain_pct": 0
+        }
+      },
+      {
+        "slug": "north-sinai",
+        "name": "شمال سيناء",
+        "zone": "canal-sinai",
+        "max_c": 18.7,
+        "min_c": 11.2,
+        "condition_ar": "رذاذ خفيف",
+        "rain_chance_pct": 62,
+        "rain_mm": 0.7,
+        "wind_kmh": 18.1,
+        "gust_kmh": 30.2,
+        "temps_source": "model_point",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 18.7,
+          "gfs_max_c": 17.7,
+          "ecmwf_rain_pct": 62,
+          "gfs_rain_pct": 50
+        }
+      },
+      {
+        "slug": "port-said",
+        "name": "بورسعيد",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "condition_ar": "رذاذ خفيف",
+        "rain_chance_pct": 47,
+        "rain_mm": 0.3,
+        "wind_kmh": 17.9,
+        "gust_kmh": 33.1,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 19.2,
+          "gfs_max_c": 18,
+          "ecmwf_rain_pct": 47,
+          "gfs_rain_pct": 25
+        }
+      },
+      {
+        "slug": "qalyubia",
+        "name": "القليوبية",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "condition_ar": "رذاذ خفيف",
+        "rain_chance_pct": 18,
+        "rain_mm": 0.7,
+        "wind_kmh": 8.8,
+        "gust_kmh": 21.2,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 19.1,
+          "gfs_max_c": 19.6,
+          "ecmwf_rain_pct": 18,
+          "gfs_rain_pct": 6
+        }
+      },
+      {
+        "slug": "qena",
+        "name": "قنا",
+        "zone": "upper-south",
+        "max_c": 22,
+        "min_c": 8,
+        "condition_ar": "غائم",
+        "rain_chance_pct": 0,
+        "rain_mm": 0,
+        "wind_kmh": 12.5,
+        "gust_kmh": 24.5,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 21.5,
+          "gfs_max_c": 21,
+          "ecmwf_rain_pct": 0,
+          "gfs_rain_pct": 0
+        }
+      },
+      {
+        "slug": "red-sea",
+        "name": "البحر الأحمر",
+        "zone": "red-sea",
+        "max_c": 21.2,
+        "min_c": 13.2,
+        "condition_ar": "غائم",
+        "rain_chance_pct": 0,
+        "rain_mm": 0,
+        "wind_kmh": 26.1,
+        "gust_kmh": 42.8,
+        "temps_source": "model_point",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 21.2,
+          "gfs_max_c": 20.8,
+          "ecmwf_rain_pct": 0,
+          "gfs_rain_pct": 0
+        }
+      },
+      {
+        "slug": "sharqia",
+        "name": "الشرقية",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "condition_ar": "رذاذ خفيف",
+        "rain_chance_pct": 22,
+        "rain_mm": 0.9,
+        "wind_kmh": 8.7,
+        "gust_kmh": 21.2,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 19.2,
+          "gfs_max_c": 17.5,
+          "ecmwf_rain_pct": 22,
+          "gfs_rain_pct": 6
+        }
+      },
+      {
+        "slug": "sohag",
+        "name": "سوهاج",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "condition_ar": "غائم",
+        "rain_chance_pct": 0,
+        "rain_mm": 0,
+        "wind_kmh": 13,
+        "gust_kmh": 31,
+        "temps_source": "bulletin_regional",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 20.4,
+          "gfs_max_c": 18.4,
+          "ecmwf_rain_pct": 0,
+          "gfs_rain_pct": 0
+        }
+      },
+      {
+        "slug": "south-sinai",
+        "name": "جنوب سيناء",
+        "zone": "canal-sinai",
+        "max_c": 22.6,
+        "min_c": 10.7,
+        "condition_ar": "غائم",
+        "rain_chance_pct": 0,
+        "rain_mm": 0,
+        "wind_kmh": 27.5,
+        "gust_kmh": 49,
+        "temps_source": "model_point",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 22.6,
+          "gfs_max_c": 21.4,
+          "ecmwf_rain_pct": 0,
+          "gfs_rain_pct": 0
+        }
+      },
+      {
+        "slug": "suez",
+        "name": "السويس",
+        "zone": "canal-sinai",
+        "max_c": 18.6,
+        "min_c": 11.6,
+        "condition_ar": "رذاذ خفيف",
+        "rain_chance_pct": 22,
+        "rain_mm": 1.3,
+        "wind_kmh": 8.3,
+        "gust_kmh": 18.7,
+        "temps_source": "model_point",
+        "rain_source": "model_point",
+        "model": {
+          "ecmwf_max_c": 18.6,
+          "gfs_max_c": 18.9,
+          "ecmwf_rain_pct": 22,
+          "gfs_rain_pct": 3
+        }
+      }
+    ],
+    "cities": [
+      {
+        "slug": "10th-of-ramadan",
+        "name": "العاشر من رمضان",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 12,
+        "wind_kmh": 14.1
+      },
+      {
+        "slug": "6th-of-october",
+        "name": "السادس من أكتوبر",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 2,
+        "wind_kmh": 10.9
+      },
+      {
+        "slug": "abu-el-nomros",
+        "name": "أبو النمرس",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 2,
+        "wind_kmh": 7
+      },
+      {
+        "slug": "abu-hammad",
+        "name": "أبو حماد",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 33,
+        "wind_kmh": 10
+      },
+      {
+        "slug": "abu-hummus",
+        "name": "أبو حمص",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 62,
+        "wind_kmh": 9.8
+      },
+      {
+        "slug": "abu-kebir",
+        "name": "أبو كبير",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 51,
+        "wind_kmh": 10
+      },
+      {
+        "slug": "abu-qir",
+        "name": "أبو قير",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 89,
+        "wind_kmh": 17.2
+      },
+      {
+        "slug": "abu-qurqas",
+        "name": "أبو قرقاص",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 11.1
+      },
+      {
+        "slug": "aga",
+        "name": "أجا",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 53,
+        "wind_kmh": 11.2
+      },
+      {
+        "slug": "agami",
+        "name": "العجمي",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 73,
+        "wind_kmh": 14.4
+      },
+      {
+        "slug": "akhmim",
+        "name": "أخميم",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 13
+      },
+      {
+        "slug": "armant",
+        "name": "أرمنت",
+        "zone": "upper-south",
+        "max_c": 22,
+        "min_c": 8,
+        "rain_chance_pct": 0,
+        "wind_kmh": 15.6
+      },
+      {
+        "slug": "ashmoun",
+        "name": "أشمون",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 8,
+        "wind_kmh": 11.1
+      },
+      {
+        "slug": "atfih",
+        "name": "أطفيح",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 0,
+        "wind_kmh": 8.7
+      },
+      {
+        "slug": "awseem",
+        "name": "أوسيم",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 8,
+        "wind_kmh": 11.1
+      },
+      {
+        "slug": "badr",
+        "name": "بدر",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 12,
+        "wind_kmh": 14.1
+      },
+      {
+        "slug": "badrasheen",
+        "name": "البدرشين",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 0,
+        "wind_kmh": 8.9
+      },
+      {
+        "slug": "banha",
+        "name": "بنها",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 18,
+        "wind_kmh": 8.8
+      },
+      {
+        "slug": "basyoun",
+        "name": "بسيون",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 45,
+        "wind_kmh": 10.9
+      },
+      {
+        "slug": "beni-mazar",
+        "name": "بني مزار",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 12.7
+      },
+      {
+        "slug": "beni-suef-city",
+        "name": "بني سويف",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 10.8
+      },
+      {
+        "slug": "biba",
+        "name": "ببا",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 10.8
+      },
+      {
+        "slug": "bilbeis",
+        "name": "بلبيس",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 22,
+        "wind_kmh": 8.7
+      },
+      {
+        "slug": "bilqas",
+        "name": "بلقاس",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 37,
+        "wind_kmh": 13.3
+      },
+      {
+        "slug": "burg-el-burullus",
+        "name": "برج البرلس",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 96,
+        "wind_kmh": 15.3
+      },
+      {
+        "slug": "damanhour",
+        "name": "دمنهور",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 49,
+        "wind_kmh": 9.2
+      },
+      {
+        "slug": "dayrut",
+        "name": "ديروط",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 11.4
+      },
+      {
+        "slug": "dekernes",
+        "name": "دكرنس",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 49,
+        "wind_kmh": 11.2
+      },
+      {
+        "slug": "desouk",
+        "name": "دسوق",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 75,
+        "wind_kmh": 10.5
+      },
+      {
+        "slug": "diarb-negm",
+        "name": "ديرب نجم",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 45,
+        "wind_kmh": 10.5
+      },
+      {
+        "slug": "edko",
+        "name": "إدكو",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 92,
+        "wind_kmh": 14.1
+      },
+      {
+        "slug": "el-alamein",
+        "name": "العلمين",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 27,
+        "wind_kmh": 12.7
+      },
+      {
+        "slug": "el-ayat",
+        "name": "العياط",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 0,
+        "wind_kmh": 8.7
+      },
+      {
+        "slug": "el-bagour",
+        "name": "الباجور",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 17,
+        "wind_kmh": 8.9
+      },
+      {
+        "slug": "el-dabaa",
+        "name": "الضبعة",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 16,
+        "wind_kmh": 14.2
+      },
+      {
+        "slug": "el-dekhila",
+        "name": "الدخيلة",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 73,
+        "wind_kmh": 14.4
+      },
+      {
+        "slug": "el-delengat",
+        "name": "الدلنجات",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 43,
+        "wind_kmh": 9.7
+      },
+      {
+        "slug": "el-fashn",
+        "name": "الفشن",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 12
+      },
+      {
+        "slug": "el-mahmoudia",
+        "name": "المحمودية",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 85,
+        "wind_kmh": 10.3
+      },
+      {
+        "slug": "el-manzala",
+        "name": "المنزلة",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 20,
+        "wind_kmh": 15.4
+      },
+      {
+        "slug": "el-obour",
+        "name": "العبور",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 14,
+        "wind_kmh": 10.6
+      },
+      {
+        "slug": "el-qanater-el-khayreya",
+        "name": "القناطر الخيرية",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 12,
+        "wind_kmh": 8.7
+      },
+      {
+        "slug": "el-saff",
+        "name": "الصف",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 0,
+        "wind_kmh": 8.7
+      },
+      {
+        "slug": "el-santa",
+        "name": "السنطة",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 31,
+        "wind_kmh": 10.8
+      },
+      {
+        "slug": "el-sarw",
+        "name": "السرو",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 27,
+        "wind_kmh": 13.4
+      },
+      {
+        "slug": "el-shohada",
+        "name": "الشهداء",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 17,
+        "wind_kmh": 8.9
+      },
+      {
+        "slug": "el-wasta",
+        "name": "الواسطى",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 10.7
+      },
+      {
+        "slug": "el-zarqa",
+        "name": "الزرقا",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 27,
+        "wind_kmh": 13.4
+      },
+      {
+        "slug": "esna",
+        "name": "إسنا",
+        "zone": "upper-south",
+        "max_c": 22,
+        "min_c": 8,
+        "rain_chance_pct": 0,
+        "wind_kmh": 17.3
+      },
+      {
+        "slug": "ezbet-el-borg",
+        "name": "عزبة البرج",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 27,
+        "wind_kmh": 13.4
+      },
+      {
+        "slug": "faqous",
+        "name": "فاقوس",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 51,
+        "wind_kmh": 10
+      },
+      {
+        "slug": "faraskur",
+        "name": "فارسكور",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 27,
+        "wind_kmh": 13.4
+      },
+      {
+        "slug": "fifth-settlement",
+        "name": "التجمع الخامس",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 6,
+        "wind_kmh": 14.3
+      },
+      {
+        "slug": "fuwwah",
+        "name": "فوة",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 85,
+        "wind_kmh": 10.3
+      },
+      {
+        "slug": "girga",
+        "name": "جرجا",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 13
+      },
+      {
+        "slug": "hawamdia",
+        "name": "الحوامدية",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 2,
+        "wind_kmh": 7
+      },
+      {
+        "slug": "heliopolis",
+        "name": "مصر الجديدة",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 2,
+        "wind_kmh": 7
+      },
+      {
+        "slug": "helwan",
+        "name": "حلوان",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 0,
+        "wind_kmh": 8.9
+      },
+      {
+        "slug": "ibshaway",
+        "name": "إبشواي",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 10.5
+      },
+      {
+        "slug": "ihnasya",
+        "name": "إهناسيا",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 10.8
+      },
+      {
+        "slug": "itay-el-baroud",
+        "name": "إيتاي البارود",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 45,
+        "wind_kmh": 10.9
+      },
+      {
+        "slug": "kafr-el-dawwar",
+        "name": "كفر الدوار",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 92,
+        "wind_kmh": 14.1
+      },
+      {
+        "slug": "kafr-el-sheikh-city",
+        "name": "كفر الشيخ",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 75,
+        "wind_kmh": 10.5
+      },
+      {
+        "slug": "kafr-el-zayat",
+        "name": "كفر الزيات",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 33,
+        "wind_kmh": 12.2
+      },
+      {
+        "slug": "kafr-saad",
+        "name": "كفر سعد",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 27,
+        "wind_kmh": 13.4
+      },
+      {
+        "slug": "kafr-saqr",
+        "name": "كفر صقر",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 51,
+        "wind_kmh": 10
+      },
+      {
+        "slug": "kafr-shokr",
+        "name": "كفر شكر",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 18,
+        "wind_kmh": 8.8
+      },
+      {
+        "slug": "kerdasa",
+        "name": "كرداسة",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 2,
+        "wind_kmh": 10.9
+      },
+      {
+        "slug": "kom-hamada",
+        "name": "كوم حمادة",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 33,
+        "wind_kmh": 12.2
+      },
+      {
+        "slug": "maghagha",
+        "name": "مغاغة",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 13.2
+      },
+      {
+        "slug": "mahalla-el-kubra",
+        "name": "المحلة الكبرى",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 53,
+        "wind_kmh": 11.2
+      },
+      {
+        "slug": "mallawi",
+        "name": "ملوي",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 12.5
+      },
+      {
+        "slug": "manfalut",
+        "name": "منفلوط",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 11.6
+      },
+      {
+        "slug": "manshaat-el-qanater",
+        "name": "منشأة القناطر",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 8,
+        "wind_kmh": 11.1
+      },
+      {
+        "slug": "mansoura",
+        "name": "المنصورة",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 49,
+        "wind_kmh": 11.2
+      },
+      {
+        "slug": "marsa-matrouh",
+        "name": "مرسى مطروح",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 9,
+        "wind_kmh": 18.2
+      },
+      {
+        "slug": "matay",
+        "name": "مطاي",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 12.7
+      },
+      {
+        "slug": "menouf",
+        "name": "منوف",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 17,
+        "wind_kmh": 8.9
+      },
+      {
+        "slug": "minya-city",
+        "name": "المنيا",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 15.2
+      },
+      {
+        "slug": "minya-el-qamh",
+        "name": "منيا القمح",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 18,
+        "wind_kmh": 8.8
+      },
+      {
+        "slug": "mit-abu-ghalib",
+        "name": "ميت أبو غالب",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 27,
+        "wind_kmh": 13.4
+      },
+      {
+        "slug": "mit-ghamr",
+        "name": "ميت غمر",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 43,
+        "wind_kmh": 10.5
+      },
+      {
+        "slug": "nag-hammadi",
+        "name": "نجع حمادي",
+        "zone": "upper-south",
+        "max_c": 22,
+        "min_c": 8,
+        "rain_chance_pct": 0,
+        "wind_kmh": 14.8
+      },
+      {
+        "slug": "nasr-city",
+        "name": "مدينة نصر",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 2,
+        "wind_kmh": 7
+      },
+      {
+        "slug": "new-damietta",
+        "name": "دمياط الجديدة",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 27,
+        "wind_kmh": 13.4
+      },
+      {
+        "slug": "port-fouad",
+        "name": "بورفؤاد",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 47,
+        "wind_kmh": 17.9
+      },
+      {
+        "slug": "port-said-city",
+        "name": "بورسعيد",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 47,
+        "wind_kmh": 17.9
+      },
+      {
+        "slug": "qaha",
+        "name": "قها",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 12,
+        "wind_kmh": 8.7
+      },
+      {
+        "slug": "qallin",
+        "name": "قلين",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 45,
+        "wind_kmh": 10.9
+      },
+      {
+        "slug": "qalyub",
+        "name": "قليوب",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 12,
+        "wind_kmh": 8.7
+      },
+      {
+        "slug": "qus",
+        "name": "قوص",
+        "zone": "upper-south",
+        "max_c": 22,
+        "min_c": 8,
+        "rain_chance_pct": 0,
+        "wind_kmh": 12.9
+      },
+      {
+        "slug": "qutour",
+        "name": "قطور",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 33,
+        "wind_kmh": 11.5
+      },
+      {
+        "slug": "quweisna",
+        "name": "قويسنا",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 18,
+        "wind_kmh": 8.8
+      },
+      {
+        "slug": "ras-el-bar",
+        "name": "رأس البر",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 27,
+        "wind_kmh": 13.4
+      },
+      {
+        "slug": "rashid",
+        "name": "رشيد",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 85,
+        "wind_kmh": 10.3
+      },
+      {
+        "slug": "sallum",
+        "name": "السلوم",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 71,
+        "wind_kmh": 14.8
+      },
+      {
+        "slug": "samalut",
+        "name": "سمالوط",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 11.7
+      },
+      {
+        "slug": "senbellawein",
+        "name": "السنبلاوين",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 49,
+        "wind_kmh": 11.2
+      },
+      {
+        "slug": "sers-el-layan",
+        "name": "سرس الليان",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 17,
+        "wind_kmh": 8.9
+      },
+      {
+        "slug": "shebin-el-kom",
+        "name": "شبين الكوم",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 17,
+        "wind_kmh": 8.9
+      },
+      {
+        "slug": "shebin-el-qanater",
+        "name": "شبين القناطر",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 12,
+        "wind_kmh": 8.7
+      },
+      {
+        "slug": "sheikh-zayed",
+        "name": "الشيخ زايد",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 2,
+        "wind_kmh": 10.9
+      },
+      {
+        "slug": "sherbin",
+        "name": "شربين",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 27,
+        "wind_kmh": 13.2
+      },
+      {
+        "slug": "shorouk",
+        "name": "الشروق",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 12,
+        "wind_kmh": 14.1
+      },
+      {
+        "slug": "shubra-el-kheima",
+        "name": "شبرا الخيمة",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 12,
+        "wind_kmh": 8.7
+      },
+      {
+        "slug": "sidi-salem",
+        "name": "سيدي سالم",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 75,
+        "wind_kmh": 10.5
+      },
+      {
+        "slug": "sinnuris",
+        "name": "سنورس",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 11.5
+      },
+      {
+        "slug": "siwa",
+        "name": "سيوة",
+        "zone": "north-coast",
+        "max_c": 17,
+        "min_c": 11,
+        "rain_chance_pct": 2,
+        "wind_kmh": 12.6
+      },
+      {
+        "slug": "sumusta",
+        "name": "سمسطا",
+        "zone": "upper-north",
+        "max_c": 19,
+        "min_c": 7,
+        "rain_chance_pct": 0,
+        "wind_kmh": 14.6
+      },
+      {
+        "slug": "tala",
+        "name": "تلا",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 31,
+        "wind_kmh": 10.8
+      },
+      {
+        "slug": "talkha",
+        "name": "طلخا",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 53,
+        "wind_kmh": 11.2
+      },
+      {
+        "slug": "tanta",
+        "name": "طنطا",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 31,
+        "wind_kmh": 10.8
+      },
+      {
+        "slug": "temay-el-amdeed",
+        "name": "تمي الأمديد",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 49,
+        "wind_kmh": 11.2
+      },
+      {
+        "slug": "tokh",
+        "name": "طوخ",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 12,
+        "wind_kmh": 8.7
+      },
+      {
+        "slug": "zagazig",
+        "name": "الزقازيق",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 22,
+        "wind_kmh": 8.7
+      },
+      {
+        "slug": "zefta",
+        "name": "زفتى",
+        "zone": "cairo-delta",
+        "max_c": 19,
+        "min_c": 10,
+        "rain_chance_pct": 43,
+        "wind_kmh": 10.5
+      }
+    ]
+  }
+}

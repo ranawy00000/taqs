@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://ranawy00000.github.io/taqs
+Sitemap: https://ranawy00000.github.io/taqs/sitemap.xml

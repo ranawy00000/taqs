@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>تشخيص</title>
+<style>
+ body{font:16px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;padding:16px;background:#fff;color:#111}
+ h1{font-size:20px;margin:0 0 12px}
+ .box{border:1px solid #ccc;padding:10px;margin:0 0 10px}
+ .k{font-weight:700}
+ .ok{color:#0a7a26}.bad{color:#b00020}
+ code{font-family:monospace;direction:ltr;display:inline-block;word-break:break-all}
+</style>
+</head>
+<body>
+<h1>تشخيص — نص ثابت بدون جافاسكريبت</h1>
+
+<div class="box" id="static">
+  <div class="k">١) نص ثابت</div>
+  <div>لو读到 السطر ده، الـHTML وصل واتعرض. التاريخ: ٢٨ ديسمبر ٢٠٢٦ — القاهرة ١٩° / ١٠°</div>
+</div>
+
+<div class="box" id="env">
+  <div class="k">٢) المتصفح (من السكريبت)</div>
+  <div id="envbody">لم يعمل السكريبت بعد…</div>
+</div>
+
+<div class="box" id="feat">
+  <div class="k">٣) خصايص</div>
+  <div id="featbody">—</div>
+</div>
+
+<div class="box" id="err">
+  <div class="k">٤) أخطاء</div>
+  <div id="errbody">لا يوجد</div>
+</div>
+
+<noscript><div class="box bad">الجافاسكريبت متوقف في المتصفح ده (noscript).</div></noscript>
+
+<script>
+/* ES5 فقط. أي صياغة حديثة هنا كانت هتقع على نفس المتصفح اللي بنشخصه،
+   فكل الاختبارات الحديثة بتتنفذ من جوه نصوص عبر new Function. */
+(function () {
+  function el(id) { return document.getElementById(id); }
+  function line(label, value, good) {
+    var d = document.createElement('div');
+    d.innerHTML = '<span class="k">' + label + ':</span> <code>' + String(value) + '</code>';
+    if (good === true) { d.className = 'ok'; }
+    if (good === false) { d.className = 'bad'; }
+    return d;
+  }
+
+  var errors = [];
+  window.onerror = function (m, s, l, c, e) {
+    errors.push(String(m));
+    el('errbody').innerHTML = '<code>' + errors.join('<br>') + '</code>';
+  };
+
+  try {
+    var ua = navigator.userAgent;
+    var m = ua.match(/Chrome\/(\d+)/);
+    var major = m ? m[1] : 'مش لاقي رقم';
+    var wv = ua.indexOf('wv)') >= 0 || ua.indexOf('; wv') >= 0;
+
+    var eb = el('envbody');
+    eb.innerHTML = '';
+    eb.appendChild(line('userAgent', ua));
+    eb.appendChild(line('Chrome', major));
+    eb.appendChild(line('WebView', wv ? 'آه (متصفح جوه تطبيق)' : 'لأ'));
+    eb.appendChild(line('الوقت الآن', new Date().toISOString()));
+    eb.appendChild(line('شاشة', window.innerWidth + '×' + window.innerHeight));
+    eb.appendChild(line('devicePixelRatio', window.devicePixelRatio));
+    eb.appendChild(line('أونلاين', navigator.onLine));
+    eb.appendChild(line('اتصال', (navigator.connection && navigator.connection.effectiveType) || 'مش معروف'));
+  } catch (e) {
+    el('envbody').innerHTML = '<span class="bad">وقع في قراءة المتصفح: <code>' + e.message + '</code></span>';
+  }
+
+  function probe(name, src) {
+    var ok = false, note = '';
+    try {
+      var f = new Function('return (' + src + ')');
+      ok = !!f();
+    } catch (e) {
+      ok = false; note = e.name;
+    }
+    var row = line(name, ok ? 'موجودة' : ('ناقصة ' + note), ok);
+    el('featbody').appendChild(row);
+    return ok;
+  }
+
+  try {
+    var fb = el('featbody');
+    fb.innerHTML = '';
+    probe('optional chaining (?. )', '({a:{b:1}}).a?.b');
+    probe('nullish coalescing (??)', '(null ?? 5)');
+    probe('Array.prototype.at', '[1,2,3].at(-1)');
+    probe('structuredClone', 'typeof structuredClone === "function"');
+    probe('BigInt', 'typeof BigInt === "function"');
+    probe('Object.fromEntries', 'typeof Object.fromEntries === "function"');
+    probe('String.replaceAll', '"a".replaceAll ? true : false');
+    probe('Promise.allSettled', 'typeof Promise.allSettled === "function"');
+    probe('CSS :has()', 'CSS && CSS.supports ? CSS.supports("selector(:has(*))") : false');
+    probe('CSS aspect-ratio', 'CSS && CSS.supports ? CSS.supports("aspect-ratio: 1") : false');
+
+    /* top-level await / dynamic import عبر data URL */
+    var imp = line('dynamic import(data:)', 'بنجرب…', null);
+    fb.appendChild(imp);
+    try {
+      var fn = new Function('return import("data:text/javascript,export default 1")');
+      fn().then(function (mod) {
+        imp.innerHTML = '<span class="k">dynamic import(data:):</span> <code class="ok">شغال</code>';
+      })['catch'](function (e) {
+        imp.innerHTML = '<span class="k">dynamic import(data:):</span> <code class="bad">فشل — ' + e.name + '</code>';
+      });
+    } catch (e) {
+      imp.innerHTML = '<span class="k">dynamic import(data:):</span> <code class="bad">الصياغة نفسها مرفوضة — ' + e.name + '</code>';
+    }
+  } catch (e) {
+    el('featbody').innerHTML = '<span class="bad">وقع في الفحص: <code>' + e.message + '</code></span>';
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+:HL["/taqs/_next/static/chunks/0gjemxqgya_28.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"date","t":"d","k":"2027-01-07","s":["accuracy","ae","ca","de","dz","iq","jo","ma","prices","sa","sources","sy"]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"en","h":262208,"c":"$Q3"}]]
+1:[["children",{"s":"(en)","h":262192,"c":"$Q2"}]]
+0:{"b":"6GahvShV_b8q8Ti-Nu4EP","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

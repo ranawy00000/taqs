@@ -1,0 +1,29 @@
+3:"$Sreact.fragment"
+4:"/taqs/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/taqs/_next/static/chunks/21ts0c8tyl76z.js"
+e:I[22016,["$d"],""]
+f:I[97367,["$4"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"className":"home2","children":[["$","section",null,{"className":"jo-hero","children":[["$","h1",null,{"className":"jo-h1","children":"الزرقاء"}],["$","p",null,{"className":"jo-cap","children":"نشرة الأرصاد الرسمية"}],["$","p",null,{"className":"jo-note","children":"مركزها الزرقاء، ورقمها من إقليم «السهول»."}]]}],["$","section",null,{"className":"card-answer","children":[["$","p",null,{"children":"آخر نشرة وصلتنا بتاريخ الخميس 31 ديسمبر 2026، ولا نشرة اليوم؛ هذه الأرقام ليست لليوم فلا نعرضها على أنها كذلك."}],["$","p",null,{"className":"srcnote","children":"تصدر نشرة الأرصاد الأردنية صباحاً، وأرقامها تخص اليوم نفسه لا يوم غد."}]]}],["$","section",null,{"className":"card-plain","children":[["$","p",null,{"className":"srcnote","children":"الأرقام من نشرة دائرة الأرصاد الجوية الأردنية، التي تنشرها وكالة الأنباء الأردنية (بترا). نقارنها برؤيا نيوز عندما تنشر الفقرة نفسها."}],["$","p",null,{"className":"srcnote","children":"حدود المحافظات: geoBoundaries، برخصة CC BY 2.5."}],["$","p",null,{"className":"srcnote","children":"بيانات الموديل: Open-Meteo، برخصة CC BY 4.0، مع تعديلات أجريناها."}],["$","p",null,{"children":["$","$Le",null,{"href":"/jo","children":"كل محافظات الأردن"}]}]]}]]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"zarqa","s":[]},"h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"jo","h":262208,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(eg)","h":262192,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f1e6","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0d1a17","media":"(prefers-color-scheme: dark)"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"طقس الزرقاء اليوم — من نشرة الأرصاد الأردنية | طقس بكره | طقس بكره"}],["$","meta","1",{"name":"description","content":"العظمى والصغرى في الزرقاء من نشرة دائرة الأرصاد الجوية الأردنية بتاريخ الخميس 31 ديسمبر 2026، ورقمها من إقليم «السهول»، مع فرصة المطر من الموديل."}],["$","meta","2",{"name":"application-name","content":"طقس بكره"}],["$","link","3",{"rel":"manifest","href":"/taqs/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"index, follow"}],["$","meta","5",{"name":"geo.region","content":"EG"}],["$","meta","6",{"name":"geo.placename","content":"Egypt"}],["$","link","7",{"rel":"canonical","href":"https://ranawy00000.github.io/taqs/jo/zarqa"}],["$","meta","8",{"name":"google-site-verification","content":"coUwbK6i8cxw9jfRzaqaup8KZlPCU1aOlwOU-RS084c"}],["$","meta","9",{"name":"google-site-verification","content":"google2d1ab6f791d63abb"}],["$","meta","10",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","11",{"name":"apple-mobile-web-app-title","content":"طقس بكره"}],["$","meta","12",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","meta","13",{"property":"og:title","content":"طقس بكره — توقعات طقس بكره في كل محافظات مصر"}],["$","meta","14",{"property":"og:description","content":"توقعات طقس بكره لكل محافظة، من بيان هيئة الأرصاد الجوية مقارنة بالنماذج العالمية."}],["$","meta","15",{"property":"og:url","content":"https://ranawy00000.github.io/taqs"}],["$","meta","16",{"property":"og:site_name","content":"طقس بكره"}],["$","meta","17",{"property":"og:locale","content":"ar_EG"}],["$","meta","18",{"property":"og:image","content":"https://ranawy00000.github.io/taqs/card.jpg"}],["$","meta","19",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","20",{"property":"og:image:width","content":"1080"}],["$","meta","21",{"property":"og:image:height","content":"1080"}],["$","meta","22",{"property":"og:image:alt","content":"طقس بكره — كارت اليوم"}],["$","meta","23",{"property":"og:type","content":"website"}],["$","meta","24",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","25",{"name":"twitter:title","content":"طقس بكره — توقعات طقس بكره في كل محافظات مصر"}],["$","meta","26",{"name":"twitter:description","content":"توقعات طقس بكره لكل محافظة، من بيان هيئة الأرصاد الجوية مقارنة بالنماذج العالمية."}],["$","meta","27",{"name":"twitter:image","content":"https://ranawy00000.github.io/taqs/card.jpg"}],["$","link","28",{"rel":"icon","href":"/taqs/favicon.ico","sizes":"any","type":"image/x-icon"}],["$","link","29",{"rel":"icon","href":"/taqs/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","30",{"rel":"icon","href":"/taqs/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","31",{"rel":"apple-touch-icon","href":"/taqs/icons/apple-touch-icon.png","sizes":"180x180","type":"image/png"}],["$","$L17","32",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$9"}},"u":"$@19","b":"6GahvShV_b8q8Ti-Nu4EP"}
+11:null
+19:true
+9:300
+9:C
+b:"$undefined"
+7:"$undefined"
+18:"$undefined"
+12:"$undefined"

@@ -1,0 +1,8 @@
+:HL["/taqs/_next/static/chunks/0gjemxqgya_28.css","style"]
+6:[["children",{"s":"__PAGE__","h":160}]]
+5:[["children",{"s":{"n":"field","t":"d","k":"fog","s":[]},"h":131168,"c":"$Q6"}]]
+4:[["children",{"s":{"n":"date","t":"d","k":"2027-01-02","s":[]},"h":393312,"c":"$Q5"}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"alexandria","s":[]},"h":393312,"c":"$Q4"}]]
+2:[["children",{"s":"v","h":262208,"c":"$Q3"}]]
+1:[["children",{"s":"(eg)","h":262192,"c":"$Q2"}]]
+0:{"b":"6GahvShV_b8q8Ti-Nu4EP","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

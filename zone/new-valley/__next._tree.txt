@@ -1,0 +1,6 @@
+:HL["/taqs/_next/static/chunks/0gjemxqgya_28.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"zone","t":"d","k":"new-valley","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"zone","h":262208,"c":"$Q3"}]]
+1:[["children",{"s":"(eg)","h":262192,"c":"$Q2"}]]
+0:{"b":"6GahvShV_b8q8Ti-Nu4EP","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
